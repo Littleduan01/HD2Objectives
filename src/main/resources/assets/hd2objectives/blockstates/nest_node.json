@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "hd2objectives:block/nest_entrance",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "hd2objectives:block/nest_entrance",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "hd2objectives:block/nest_entrance",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "hd2objectives:block/nest_entrance",
+      "y": 270
+    }
+  }
+}

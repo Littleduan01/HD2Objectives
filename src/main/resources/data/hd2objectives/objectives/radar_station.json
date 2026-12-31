@@ -1,0 +1,42 @@
+{
+  "id": "hd2objectives:radar_station",
+  "type": "radar_station",
+  "category": "secondary",
+  "debugName": "radar_station",
+  "uiKey": "objective.radar_station",
+  "tags": [
+    "mission",
+    "interaction",
+    "mechanical",
+    "vertical_slice"
+  ],
+  "footprint": "5x5",
+  "clearanceHeight": 5.0,
+  "placementSource": "debug",
+  "activationRadius": 16.0,
+  "interactionRadius": 8.0,
+  "guardProfile": "hd2enemies:objective_guard",
+  "guardBaseBudget": 20,
+  "guardTrigger": "on_activate",
+  "guardThresholdPercent": 0,
+  "completionRule": "final_step",
+  "failureRule": "structure_destroyed",
+  "timeoutTicks": 0,
+  "typeConfig": {
+    "targetSource": "mission_seed",
+    "debugTargetAzimuth": 0.0,
+    "debugTargetElevation": 45.0,
+    "toleranceDegrees": 6.0,
+    "holdSeconds": 2.0,
+    "stepDegrees": 1.5,
+    "maxStepDegrees": 5.0,
+    "minElevation": -20.0,
+    "maxElevation": 85.0,
+    "maxOperators": 1,
+    "operatorTimeoutTicks": 600,
+    "adjustsPerSecond": 20,
+    "minTargetElevation": 5.0,
+    "maxTargetElevation": 80.0,
+    "requireConfirm": false
+  }
+}

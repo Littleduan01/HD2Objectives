@@ -1,0 +1,6 @@
+{
+  "radar_lock": {
+    "subtitle": "hd2objectives.subtitle.radar_lock",
+    "sounds": ["hd2objectives:radar_lock"]
+  }
+}

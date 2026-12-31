@@ -1,0 +1,33 @@
+{
+  "id": "hd2objectives:terminal_upload",
+  "type": "terminal_upload",
+  "category": "primary",
+  "debugName": "terminal_upload",
+  "uiKey": "objective.terminal_upload",
+  "tags": [
+    "mission",
+    "interaction",
+    "vertical_slice"
+  ],
+  "footprint": "3x3",
+  "clearanceHeight": 3.0,
+  "placementSource": "debug",
+  "activationRadius": 30.0,
+  "interactionRadius": 4.0,
+  "guardProfile": "hd2enemies:objective_guard",
+  "guardBaseBudget": 28,
+  "guardTrigger": "on_progress_threshold",
+  "guardThresholdPercent": 50,
+  "completionRule": "progress_full",
+  "failureRule": "structure_destroyed",
+  "timeoutTicks": 0,
+  "typeConfig": {
+    "uploadSeconds": 40.0,
+    "verifySeconds": 2.0,
+    "interactionRadius": 4.0,
+    "activationRadius": 30.0,
+    "guardThresholdPercent": 50,
+    "pauseWhenEmpty": true,
+    "playersStackProgress": false
+  }
+}

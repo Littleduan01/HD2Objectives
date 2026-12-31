@@ -1,0 +1,9 @@
+{
+  "loader": "neoforge:obj",
+  "model": "hd2objectives:models/block/nest_entrance.obj",
+  "automatic_culling": false,
+  "flip_v": false,
+  "textures": {
+    "particle": "hd2objectives:block/hive_rock"
+  }
+}

@@ -1,0 +1,15 @@
+newmtl hive_rock
+Kd 1 1 1
+map_Kd hd2objectives:block/hive_rock
+
+newmtl hive_cave_radial_soft
+Kd 1 1 1
+map_Kd hd2objectives:block/hive_cave_radial_soft
+
+newmtl hive_cave_depth_soft
+Kd 1 1 1
+map_Kd hd2objectives:block/hive_cave_depth_soft
+
+newmtl hive_rim_amber_v2
+Kd 1 1 1
+map_Kd hd2objectives:block/hive_rim_amber_v2

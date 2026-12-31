@@ -1,0 +1,73 @@
+{
+  "id": "hd2objectives:terminid_nest",
+  "type": "terminid_nest",
+  "category": "primary",
+  "debugName": "terminid_nest",
+  "uiKey": "objective.terminid_nest",
+  "tags": [
+    "mission",
+    "destruction",
+    "combat",
+    "vertical_slice"
+  ],
+  "footprint": "21x21",
+  "clearanceHeight": 4.0,
+  "placementSource": "debug",
+  "activationRadius": 24.0,
+  "interactionRadius": 24.0,
+  "guardProfile": "hd2enemies:objective_guard",
+  "guardBaseBudget": 32,
+  "guardTrigger": "on_progress_threshold",
+  "guardThresholdPercent": 34,
+  "completionRule": "node_count",
+  "failureRule": "none",
+  "timeoutTicks": 0,
+  "typeConfig": {
+    "requiredNodes": 5,
+    "nodeHealth": 100.0,
+    "nodeHealthJitter": 0.15,
+    "nodeRadius": 10.0,
+    "requiresExplosion": true,
+    "explosionDamage": 100.0,
+    "gunDamage": 0.0,
+    "guardThresholdPercent": 34,
+    "destroyRadius": 6.0,
+    "nodes": [
+      {
+        "id": "n0",
+        "dx": 0.0,
+        "dy": 0.0,
+        "dz": 0.0,
+        "healthMultiplier": 1.0
+      },
+      {
+        "id": "n1",
+        "dx": 8.0,
+        "dy": 0.0,
+        "dz": 0.0,
+        "healthMultiplier": 1.0
+      },
+      {
+        "id": "n2",
+        "dx": -8.0,
+        "dy": 0.0,
+        "dz": 0.0,
+        "healthMultiplier": 1.0
+      },
+      {
+        "id": "n3",
+        "dx": 0.0,
+        "dy": 0.0,
+        "dz": 8.0,
+        "healthMultiplier": 1.0
+      },
+      {
+        "id": "n4",
+        "dx": 0.0,
+        "dy": 0.0,
+        "dz": -8.0,
+        "healthMultiplier": 1.0
+      }
+    ]
+  }
+}

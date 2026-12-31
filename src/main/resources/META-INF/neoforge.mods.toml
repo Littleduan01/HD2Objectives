@@ -1,0 +1,50 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "${mod_license}"
+issueTrackerURL = ""
+
+[[mods]]
+modId = "${mod_id}"
+version = "${mod_version}"
+displayName = "${mod_name}"
+authors = "${mod_authors}"
+description = "${mod_description}"
+
+[[dependencies.${mod_id}]]
+    modId = "neoforge"
+    type = "required"
+    versionRange = "${neoforge_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "minecraft"
+    type = "required"
+    versionRange = "${minecraft_version_range}"
+    ordering = "NONE"
+    side = "BOTH"
+
+[[dependencies.${mod_id}]]
+    modId = "geckolib"
+    type = "required"
+    versionRange = "[${geckolib_version},)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+# HD2Core is optional: the objective framework must still load in a world where the
+# handshake mod is missing. Nothing in HD2Objectives requires the handshake to function.
+[[dependencies.${mod_id}]]
+    modId = "hd2core"
+    type = "optional"
+    versionRange = "[0.1.0,)"
+    ordering = "AFTER"
+    side = "BOTH"
+
+# HD2Enemies is required for the objective guard: a guard request has nowhere to go
+# without the encounter director. Loaded AFTER so its registries exist first.
+[[dependencies.${mod_id}]]
+    modId = "hd2enemies"
+    type = "required"
+    versionRange = "[0.6.0,)"
+    ordering = "AFTER"
+    side = "BOTH"

@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=south": {
+      "model": "hd2objectives:block/radar_station"
+    },
+    "facing=west": {
+      "model": "hd2objectives:block/radar_station",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "hd2objectives:block/radar_station",
+      "y": 180
+    },
+    "facing=east": {
+      "model": "hd2objectives:block/radar_station",
+      "y": 270
+    }
+  }
+}

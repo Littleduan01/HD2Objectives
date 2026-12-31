@@ -1,0 +1,7 @@
+newmtl valve_materials
+Kd 1 1 1
+map_Kd hd2objectives:block/valve_materials
+
+newmtl valve_signal
+Kd 1 1 1
+map_Kd hd2objectives:block/valve_signal

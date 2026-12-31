@@ -1,0 +1,8 @@
+{
+  "loader": "neoforge:obj",
+  "model": "hd2objectives:models/block/industrial_valve.obj",
+  "automatic_culling": false,
+  "textures": {
+    "particle": "hd2objectives:block/valve_materials"
+  }
+}
